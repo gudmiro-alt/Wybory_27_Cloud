@@ -1,9 +1,9 @@
 {
  "updated": "2026-11-28T10:02:00Z",
- "checked": "2026-11-28T23:39:35Z",
+ "checked": "2026-11-29T07:23:48Z",
  "status": {
   "ewAvg": "ok",
-  "apAvg": "ok",
+  "apAvg": "błąd: 429 Client Error: Too Many Requests for url: https://atlaspolityczny.pl/sondaze/",
   "ppAvg": "ok"
  },
  "sources": {

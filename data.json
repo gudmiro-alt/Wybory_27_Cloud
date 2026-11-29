@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T10:02:00Z",
- "checked": "2026-11-29T07:23:48Z",
+ "updated": "2026-11-29T16:55:53Z",
+ "checked": "2026-11-29T16:55:53Z",
  "status": {
   "ewAvg": "ok",
-  "apAvg": "błąd: 429 Client Error: Too Many Requests for url: https://atlaspolityczny.pl/sondaze/",
+  "apAvg": "ok",
   "ppAvg": "ok"
  },
  "sources": {
@@ -25,7 +25,7 @@
    "KPP": 8.8,
    "LEWICA": 7.4,
    "R+": 4.7,
-   "RAZEM": 4.3,
+   "RAZEM": 4.2,
    "PSL": 3.5,
    "PL2050": 1.6
   },

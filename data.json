@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-08T05:00:39Z",
- "checked": "2026-12-08T05:00:39Z",
+ "checked": "2026-12-08T18:20:28Z",
  "status": {
   "ewAvg": "ok",
   "apAvg": "ok",
-  "ppAvg": "błąd: HTTPSConnectionPool(host='politpro.eu', port=443): Read timed out. (read timeout"
+  "ppAvg": "ok"
  },
  "sources": {
   "ewAvg": {

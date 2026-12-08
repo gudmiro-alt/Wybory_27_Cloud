@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-07T15:17:11Z",
- "checked": "2026-12-07T15:17:11Z",
+ "updated": "2026-12-08T05:00:39Z",
+ "checked": "2026-12-08T05:00:39Z",
  "status": {
   "ewAvg": "ok",
   "apAvg": "ok",
-  "ppAvg": "ok"
+  "ppAvg": "błąd: HTTPSConnectionPool(host='politpro.eu', port=443): Read timed out. (read timeout"
  },
  "sources": {
   "ewAvg": {
-   "RAZEM": 3.84,
-   "LEWICA": 7.14,
-   "KO": 30.59,
-   "PL2050": 1.14,
-   "PSL": 4.09,
-   "R+": 5.11,
-   "PIS": 19.44,
-   "KONF": 13.26,
-   "KPP": 8.54
+   "RAZEM": 3.8,
+   "LEWICA": 7.07,
+   "KO": 30.85,
+   "PL2050": 1.27,
+   "PSL": 4.07,
+   "R+": 4.97,
+   "PIS": 19.93,
+   "KONF": 13.27,
+   "KPP": 8.22
   },
   "apAvg": {
    "KO": 33.0,

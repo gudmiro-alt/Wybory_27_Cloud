@@ -1,8 +1,33 @@
 {
-"generated": "2026-12-02T08:33:20Z",
+"generated": "2026-12-09T04:46:40Z",
 "source": "https://ewybory.eu/sondaze/polska/",
-"count": 371,
+"count": 372,
 "polls": [
+{
+"date_start": "2026-11-30",
+"date_end": "2026-12-03",
+"date_kind": "fieldwork",
+"pollster": "CBOS",
+"pollster_id": "CBOS",
+"n": 1000,
+"url": "https://ewybory.eu/sondaze/sondaz-cbos-30-11-03-12-2026/",
+"election": false,
+"rplus_column": true,
+"rplus_listed": true,
+"hypothetical": [],
+"notes": [],
+"values": {
+"RAZEM": 5.4,
+"LEWICA": 3.3,
+"KO": 26.9,
+"PL2050": 0.7,
+"PSL": 3.0,
+"R+": 2.7,
+"PIS": 18.1,
+"KONF": 14.2,
+"KPP": 7.3
+}
+},
 {
 "date_start": "2026-11-27",
 "date_end": "2026-11-29",

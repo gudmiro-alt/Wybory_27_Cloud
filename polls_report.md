@@ -1,9 +1,9 @@
 # Raport zakresu danych (ewybory.eu)
-Wygenerowano: 2026-12-09 20:54 UTC
+Wygenerowano: 2026-12-11 05:51 UTC
 
-- Sondaży: **372** (wyniki wyborów w danych: 2)
-- Zakres dat: **2023-10-22 … 2026-12-07**
-- Wierszy odrzuconych przy odczycie: 0; poprzednia liczba w pliku: 372
+- Sondaży: **373** (wyniki wyborów w danych: 2)
+- Zakres dat: **2023-10-22 … 2026-12-09**
+- Wierszy odrzuconych przy odczycie: 0; poprzednia liczba w pliku: 374
 
 ## Liczba sondaży wg roku
 | rok | sondaży |
@@ -11,23 +11,23 @@ Wygenerowano: 2026-12-09 20:54 UTC
 | 2023 | 13 |
 | 2024 | 116 |
 | 2025 | 126 |
-| 2026 | 117 |
+| 2026 | 118 |
 
 ## Pracownie (liczba sondaży)
-United Surveys: 80, IBRiS: 62, Opinia24: 61, Pollster: 58, CBOS: 49, OGB: 24, Research Partner: 21, Ipsos: 14, ARC Rynek i Opinia: 1, CBM Indicator: 1, IBSP: 1
+United Surveys: 80, Opinia24: 62, IBRiS: 62, Pollster: 58, CBOS: 49, OGB: 24, Research Partner: 21, Ipsos: 14, ARC Rynek i Opinia: 1, CBM Indicator: 1, IBSP: 1
 
 ## Pokrycie partii
 | partia | pierwszy | ostatni | sondaży |
 |---|---|---|---|
-| KO | 2023-10-22 | 2026-12-07 | 372 |
-| PIS | 2023-10-22 | 2026-12-07 | 372 |
-| KONF | 2023-10-22 | 2026-12-07 | 372 |
-| KPP | 2025-05-28 | 2026-12-07 | 183 |
-| LEWICA | 2023-10-22 | 2026-12-07 | 372 |
-| RAZEM | 2024-11-06 | 2026-12-07 | 251 |
-| PSL | 2025-06-24 | 2026-12-07 | 178 |
-| PL2050 | 2025-06-24 | 2026-12-07 | 178 |
-| R+ | 2026-04-19 | 2026-12-07 | 50 |
+| KO | 2023-10-22 | 2026-12-09 | 373 |
+| PIS | 2023-10-22 | 2026-12-09 | 373 |
+| KONF | 2023-10-22 | 2026-12-09 | 373 |
+| KPP | 2025-05-28 | 2026-12-09 | 184 |
+| LEWICA | 2023-10-22 | 2026-12-09 | 373 |
+| RAZEM | 2024-11-06 | 2026-12-09 | 252 |
+| PSL | 2025-06-24 | 2026-12-09 | 179 |
+| PL2050 | 2025-06-24 | 2026-12-09 | 179 |
+| R+ | 2026-04-19 | 2026-12-09 | 51 |
 | TD | 2023-10-22 | 2025-06-14 | 194 |
 
 ## R+ w sondażach wg miesiąca (od 2026)
@@ -44,7 +44,7 @@ United Surveys: 80, IBRiS: 62, Opinia24: 61, Pollster: 58, CBOS: 49, OGB: 24, Re
 | 2026-09 | 9 | 0 | 0 | 9 |
 | 2026-10 | 10 | 0 | 0 | 10 |
 | 2026-11 | 11 | 0 | 0 | 11 |
-| 2026-12 | 3 | 0 | 0 | 3 |
+| 2026-12 | 4 | 0 | 0 | 4 |
 
 ## Duplikaty (ten sam sondaż w kilku wariantach, np. z i bez R+): 8
 
@@ -77,4 +77,4 @@ United Surveys: 80, IBRiS: 62, Opinia24: 61, Pollster: 58, CBOS: 49, OGB: 24, Re
 | 2026-09 | 9 | 7 |
 | 2026-10 | 10 | 7 |
 | 2026-11 | 11 | 7 |
-| 2026-12 | 3 | 3 |
+| 2026-12 | 4 | 4 |

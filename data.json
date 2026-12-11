@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-10T10:23:27Z",
- "checked": "2026-12-10T10:23:27Z",
+ "updated": "2026-12-11T05:51:53Z",
+ "checked": "2026-12-11T05:51:53Z",
  "status": {
   "ewAvg": "ok",
-  "apAvg": "ok",
+  "apAvg": "błąd: 429 Client Error: Too Many Requests for url: https://atlaspolityczny.pl/sondaze/",
   "ppAvg": "ok"
  },
  "sources": {
   "ewAvg": {
-   "RAZEM": 4.38,
-   "LEWICA": 6.41,
-   "KO": 29.84,
-   "PL2050": 1.2,
-   "PSL": 3.79,
-   "R+": 4.59,
+   "RAZEM": 4.39,
+   "LEWICA": 6.08,
+   "KO": 29.4,
+   "PL2050": 1.21,
+   "PSL": 3.65,
+   "R+": 4.58,
    "PIS": 20.31,
-   "KONF": 13.07,
-   "KPP": 8.01
+   "KONF": 12.93,
+   "KPP": 8.04
   },
   "apAvg": {
    "KO": 32.4,
@@ -30,15 +30,15 @@
    "PL2050": 1.2
   },
   "ppAvg": {
-   "KO": 32.2,
-   "PIS": 21.6,
-   "KONF": 14.2,
-   "KPP": 8.5,
-   "LEWICA": 6.8,
+   "KO": 32.1,
+   "PIS": 21.9,
+   "KONF": 13.7,
+   "KPP": 8.8,
+   "LEWICA": 6.6,
    "R+": 5.2,
-   "RAZEM": 4.7,
-   "PSL": 4.2,
-   "PL2050": 1.1
+   "RAZEM": 4.8,
+   "PSL": 4.1,
+   "PL2050": 1.2
   }
  },
  "info": {

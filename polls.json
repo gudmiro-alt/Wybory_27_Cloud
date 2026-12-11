@@ -1,8 +1,33 @@
 {
-"generated": "2026-12-09T20:54:40Z",
+"generated": "2026-12-11T05:51:55Z",
 "source": "https://ewybory.eu/sondaze/polska/",
-"count": 374,
+"count": 375,
 "polls": [
+{
+"date_start": "2026-12-07",
+"date_end": "2026-12-09",
+"date_kind": "fieldwork",
+"pollster": "Opinia24",
+"pollster_id": "Opinia24",
+"n": 1001,
+"url": "https://ewybory.eu/sondaze/sondaz-opinia24-07-09-12-2026/",
+"election": false,
+"rplus_column": true,
+"rplus_listed": true,
+"hypothetical": [],
+"notes": [],
+"values": {
+"RAZEM": 4.6,
+"LEWICA": 4.3,
+"KO": 30.6,
+"PL2050": 1.7,
+"PSL": 2.2,
+"R+": 4.3,
+"PIS": 22.1,
+"KONF": 12.0,
+"KPP": 8.7
+}
+},
 {
 "date_start": "2026-12-04",
 "date_end": "2026-12-07",

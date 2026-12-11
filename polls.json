@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-11T05:51:55Z",
+"generated": "2026-12-11T20:22:25Z",
 "source": "https://ewybory.eu/sondaze/polska/",
-"count": 375,
+"count": 376,
 "polls": [
 {
 "date_start": "2026-12-07",
@@ -76,6 +76,31 @@
 "PIS": 18.2,
 "KONF": 14.7,
 "KPP": 7.7
+}
+},
+{
+"date_start": "2026-11-23",
+"date_end": "2026-12-04",
+"date_kind": "fieldwork",
+"pollster": "OGB",
+"pollster_id": "OGB",
+"n": 2000,
+"url": "https://ewybory.eu/sondaze/sondaz-ogb-23-11-04-12-2026/",
+"election": false,
+"rplus_column": true,
+"rplus_listed": true,
+"hypothetical": [],
+"notes": [],
+"values": {
+"RAZEM": 3.0,
+"LEWICA": 5.5,
+"KO": 39.5,
+"PL2050": 0.9,
+"PSL": 2.4,
+"R+": 3.4,
+"PIS": 23.7,
+"KONF": 14.5,
+"KPP": 7.0
 }
 },
 {

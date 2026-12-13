@@ -109,26 +109,37 @@
   } };
   if (window.visualViewport) { let t = null; visualViewport.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { if (main) { main.options.devicePixelRatio = (window.devicePixelRatio || 1) * Math.max(1, visualViewport.scale); main.resize(); main.update("none"); } }, 200); }); }
 
+  // Oś czasu ciągła (w miesiącach od 1.11.2025): początek obu linii prognozy leży w punkcie „teraz” = koniec linii głównej i przesuwa się wraz z najnowszymi sondażami
+  const dim = (y, m) => new Date(y, m, 0).getDate();
+  const xOf = ds => { const [y, m, d] = String(ds).slice(0, 10).split("-").map(Number); return (y - 2025) * 12 + (m - 11) + (d - 1) / dim(y, m); };
+  const xm = i => i + 14 / 30;                                  // punkty miesięczne modelu = połowa miesiąca
+
   function drawMain() {
     if (!F || !$("t2").classList.contains("active")) return;
-    const band = $("bandChk").checked, ds = [];
+    const band = $("bandChk").checked, cont = $("contChk").checked, ds = [], nowX = xOf(F.last_poll), last = F.months.length - 1, xEnd = xOf(F.election_date);
+    const X = i => (i === last ? xEnd : xm(i));
     Object.keys(F.parties).filter(p => active.has(p)).forEach(p => {
-      const q = F.parties[p], c = COLORS[p];
-      ds.push({ label: LBL[p], data: q.hist, borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.25, spanGaps: false });
-      ds.push({ label: LBL[p] + " (scenariusz)", data: q.proj, borderColor: c, borderDash: [6, 4], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.25 });
-      if ($("contChk").checked) ds.push({ label: LBL[p] + " (kontynuacja trendu)", data: q.proj_b, borderColor: c, borderDash: [2, 3], borderWidth: 1.6, pointRadius: 0, pointHoverRadius: 4, tension: 0.25 });
+      const q = F.parties[p], c = COLORS[p], cur = q.proj.findIndex(v => v != null);
+      if (cur < 0) return;
+      const nowV = q.proj[cur], start = { x: nowX, y: nowV };
+      const histPts = []; q.hist.forEach((v, i) => { if (i < cur + 1 && xm(i) < nowX - 0.2) histPts.push({ x: xm(i), y: v }); }); histPts.push(start);
+      const fut = arr => [start, ...arr.map((v, i) => ({ x: X(i), y: v })).filter((o, i) => i > cur && o.y != null)];
+      ds.push({ label: LBL[p], data: histPts, borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.25, spanGaps: false });
+      ds.push({ label: LBL[p] + " (scenariusz)", data: fut(q.proj), borderColor: c, borderDash: [6, 4], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0.25 });
+      if (cont) ds.push({ label: LBL[p] + " (kontynuacja trendu)", data: fut(q.proj_b), borderColor: c, borderDash: [2, 3], borderWidth: 1.6, pointRadius: 0, pointHoverRadius: 4, tension: 0.25 });
       if (band) {
-        ds.push({ label: LBL[p] + " dół", data: q.lo, borderColor: "transparent", pointRadius: 0, fill: false, _band: true });
-        ds.push({ label: LBL[p] + " góra", data: q.hi, borderColor: "transparent", pointRadius: 0, backgroundColor: c + "30", fill: "-1", _band: true });
+        ds.push({ label: LBL[p] + " dół", data: fut(q.lo), borderColor: "transparent", pointRadius: 0, fill: false, _band: true });
+        ds.push({ label: LBL[p] + " góra", data: fut(q.hi), borderColor: "transparent", pointRadius: 0, backgroundColor: c + "30", fill: "-1", _band: true });
       }
     });
-    ds.push({ label: "próg 5%", data: F.months.map(() => 5), borderColor: "#facc15", borderDash: [2, 4], borderWidth: 1, pointRadius: 0 });
+    ds.push({ label: "próg 5%", data: [{ x: 0, y: 5 }, { x: xEnd, y: 5 }], borderColor: "#facc15", borderDash: [2, 4], borderWidth: 1, pointRadius: 0 });
     if (main) main.destroy();
-    main = new Chart($("mainChart"), { type: "line", data: { labels: F.months, datasets: ds }, plugins: [zoomPlugin], options: {
-      responsive: true, maintainAspectRatio: false, animation: false, devicePixelRatio: (window.devicePixelRatio || 1) * Math.max(1, (window.visualViewport && visualViewport.scale) || 1),
-      interaction: { mode: "index", intersect: false },
-      plugins: { legend: { display: false }, tooltip: { filter: it => !it.dataset._band, callbacks: { label: c => c.parsed.y == null ? null : `${c.dataset.label}: ${f1(c.parsed.y)}%` } } },
-      scales: { x: { ticks: { color: "#94a3b8", maxRotation: 0, autoSkip: true, maxTicksLimit: 9 }, grid: { color: "#1e293b" } }, y: { ticks: { color: "#94a3b8", callback: v => v + "%" }, grid: { color: "#334155" }, suggestedMin: 0 } } } });
+    main = new Chart($("mainChart"), { type: "line", data: { datasets: ds }, plugins: [zoomPlugin], options: {
+      responsive: true, maintainAspectRatio: false, animation: false, parsing: false, devicePixelRatio: (window.devicePixelRatio || 1) * Math.max(1, (window.visualViewport && visualViewport.scale) || 1),
+      interaction: { mode: "nearest", axis: "x", intersect: false },
+      plugins: { legend: { display: false }, tooltip: { filter: it => !it.dataset._band, callbacks: { title: it => it.length ? F.months[Math.max(0, Math.min(last, Math.floor(it[0].parsed.x)))] : "", label: c => c.parsed.y == null ? null : `${c.dataset.label}: ${f1(c.parsed.y)}%` } } },
+      scales: { x: { type: "linear", min: 0, max: xEnd + 0.1, ticks: { color: "#94a3b8", stepSize: 3, maxRotation: 0, callback: v => (Number.isInteger(v) && F.months[v]) || "" }, grid: { color: "#1e293b" } },
+                y: { ticks: { color: "#94a3b8", callback: v => v + "%" }, grid: { color: "#334155" }, suggestedMin: 0 } } } });
   }
 
   function renderSeats() {

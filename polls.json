@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-14T13:59:42Z",
+"generated": "2026-12-16T05:55:52Z",
 "source": "https://ewybory.eu/sondaze/polska/",
-"count": 377,
+"count": 378,
 "polls": [
 {
 "date_start": "2026-12-09",
@@ -101,6 +101,31 @@
 "PIS": 18.2,
 "KONF": 14.7,
 "KPP": 7.7
+}
+},
+{
+"date_start": "2026-12-04",
+"date_end": "2026-12-05",
+"date_kind": "fieldwork",
+"pollster": "IBRiS",
+"pollster_id": "IBRiS",
+"n": 1067,
+"url": "https://ewybory.eu/sondaze/sondaz-ibris-04-05-12-2026/",
+"election": false,
+"rplus_column": true,
+"rplus_listed": true,
+"hypothetical": [],
+"notes": [],
+"values": {
+"RAZEM": 4.6,
+"LEWICA": 6.8,
+"KO": 30.2,
+"PL2050": 0.2,
+"PSL": 4.6,
+"R+": 6.0,
+"PIS": 18.7,
+"KONF": 13.6,
+"KPP": 8.9
 }
 },
 {

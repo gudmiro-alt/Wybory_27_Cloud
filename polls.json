@@ -1,8 +1,33 @@
 {
-"generated": "2026-12-16T05:55:52Z",
+"generated": "2026-12-22T15:51:47Z",
 "source": "https://ewybory.eu/sondaze/polska/",
-"count": 378,
+"count": 379,
 "polls": [
+{
+"date_start": "2026-12-18",
+"date_end": "2026-12-19",
+"date_kind": "fieldwork",
+"pollster": "United Surveys by IBRiS",
+"pollster_id": "United Surveys",
+"n": 1000,
+"url": "https://ewybory.eu/sondaze/sondaz-united-surveys-18-19-12-2026/",
+"election": false,
+"rplus_column": true,
+"rplus_listed": true,
+"hypothetical": [],
+"notes": [],
+"values": {
+"RAZEM": 4.7,
+"LEWICA": 7.0,
+"KO": 31.6,
+"PL2050": 0.2,
+"PSL": 5.4,
+"R+": 6.5,
+"PIS": 18.6,
+"KONF": 11.6,
+"KPP": 8.9
+}
+},
 {
 "date_start": "2026-12-09",
 "date_end": "2026-12-10",

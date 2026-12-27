@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T23:39:36Z",
- "checked": "2026-12-27T18:51:51Z",
+ "updated": "2026-12-27T23:50:21Z",
+ "checked": "2026-12-27T23:50:21Z",
  "status": {
   "ewAvg": "ok",
   "apAvg": "ok",
@@ -32,7 +32,7 @@
   "ppAvg": {
    "KO": 33.2,
    "PIS": 22.4,
-   "KONF": 13.3,
+   "KONF": 13.2,
    "KPP": 8.8,
    "LEWICA": 6.2,
    "RAZEM": 4.7,
